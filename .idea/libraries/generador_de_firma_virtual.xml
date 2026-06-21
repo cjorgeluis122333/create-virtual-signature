@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="generador-de-firma-virtual">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/generador-de-firma-virtual.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
